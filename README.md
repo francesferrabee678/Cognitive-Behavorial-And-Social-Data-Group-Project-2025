@@ -1,4 +1,4 @@
-# Cognitive, Behavioural and Social Data Group Project 2025
+# Cognitive, Behavioral and Social Data Group Project 2025
 
 As part of this course, we were assigned to groups of three or four and tasked with developing and presenting a project based on an existing social, psychological, or behavioural dataset.
 
