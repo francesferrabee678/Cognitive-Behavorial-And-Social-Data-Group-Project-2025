@@ -9,5 +9,5 @@ Since this was a group project, we met multiple times to work together on the da
 ## Project Materials
 
 - **[Project Report](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/project%20report.docx)**
-- **[Presentation](ADD_PRESENTATION_LINK_HERE)**
+- **[Presentation](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/Power%20Point%20for%20project.pptx)**
 - **[Code](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/Code%20for%20project.ipynb)**
