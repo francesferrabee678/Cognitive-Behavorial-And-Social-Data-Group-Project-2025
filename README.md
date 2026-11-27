@@ -1,9 +1,13 @@
-# Cognitive Behavorial And Social Data Group Project 2025
+# Cognitive, Behavioural and Social Data Group Project 2025
 
-In a group of three or four people we were tasked with creating and presenting a project using a pre-existing social, psychological or behavioural dataset.
+As part of this course, we were assigned to groups of three or four and tasked with developing and presenting a project based on an existing social, psychological, or behavioural dataset.
 
-We chose to do our project on the effects of remote work on mental health using a dataset we found on kaggle. As this was a group project we met multiple times to work on the code, and prepare the report and the presentation.
+Our group chose to investigate **The effects of remote work on mental health**, using a dataset we found on Kaggle.
 
-[The report](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/project%20report.docx)
-(The presentation)
-[The code](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/Code%20for%20project.ipynb)
+Since this was a group project, we met multiple times to work together on the data analysis and code, as well as to prepare the final report and presentation.
+
+## Project Materials
+
+- **[Project Report](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/project%20report.docx)**
+- **[Presentation](ADD_PRESENTATION_LINK_HERE)**
+- **[Code](https://github.com/francesferrabee678/Cognitive-Behavorial-And-Social-Data-Group-Project-2025/blob/main/Code%20for%20project.ipynb)**
